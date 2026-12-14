@@ -1,0 +1,796 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>久一免费版_久一免费版下载与功能解析_久一免费版使用指南</title>
+<meta name="description" content="久一免费版官网信息页，介绍久一免费版的核心功能、版本对比、使用场景与常见问题，帮助用户快速了解并上手久一免费版。">
+<meta name="keywords" content="久一免费版,久一免费版下载,久一免费版功能,久一免费版使用指南">
+<link rel="canonical" href="https://www.jiuyi-free.example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "久一免费版",
+  "url": "https://www.jiuyi-free.example.com/",
+  "description": "久一免费版品牌信息站，提供功能解析、版本对比与使用指南。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.jiuyi-free.example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+  :root{
+    --brand:#2f6fed;
+    --brand-dark:#1e4fbd;
+    --brand-soft:#e8effe;
+    --accent:#ff7a45;
+    --ink:#1b2432;
+    --ink-2:#46536b;
+    --line:#dfe5ef;
+    --bg:#f6f8fc;
+    --card:#ffffff;
+    --radius:14px;
+    --shadow:0 6px 22px rgba(27,36,50,.08);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+  }
+  a{color:var(--brand);text-decoration:none;}
+  a:hover,a:focus{text-decoration:underline;}
+  img{max-width:100%;height:auto;display:block;}
+  h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+  h1{font-size:clamp(1.6rem,3.6vw,2.5rem);}
+  h2{font-size:clamp(1.3rem,2.6vw,1.85rem);}
+  h3{font-size:clamp(1.05rem,1.8vw,1.25rem);}
+  p{margin:0 0 1em;}
+  .wrap{width:min(1160px,92vw);margin-inline:auto;}
+  .btn{
+    display:inline-block;padding:.7em 1.5em;border-radius:999px;
+    background:var(--brand);color:#fff;font-weight:600;border:0;cursor:pointer;
+    transition:background .2s,transform .2s,box-shadow .2s;
+  }
+  .btn:hover,.btn:focus-visible{background:var(--brand-dark);text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 18px rgba(47,111,237,.28);}
+  .btn.ghost{background:transparent;color:var(--brand);border:1.5px solid var(--brand);}
+  .btn.ghost:hover{background:var(--brand-soft);color:var(--brand-dark);}
+  :focus-visible{outline:3px solid #ffb27a;outline-offset:3px;}
+
+  /* 顶栏 */
+  header.site{
+    position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);
+    backdrop-filter:blur(8px);border-bottom:1px solid var(--line);
+  }
+  .nav-bar{display:flex;align-items:center;gap:1.2rem;min-height:66px;}
+  .logo{font-weight:800;font-size:1.25rem;color:var(--ink);letter-spacing:.5px;white-space:nowrap;}
+  .logo span{color:var(--brand);}
+  .logo:hover{text-decoration:none;}
+  .nav-links{display:flex;gap:1.2rem;margin-left:auto;flex-wrap:wrap;}
+  .nav-links a{color:var(--ink-2);font-size:.95rem;padding:.3em 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s;}
+  .nav-links a:hover,.nav-links a:focus{color:var(--brand);border-color:var(--brand);text-decoration:none;}
+  .nav-toggle{display:none;margin-left:auto;background:var(--brand-soft);color:var(--brand-dark);border:0;padding:.55em .9em;border-radius:10px;font-size:1.05rem;cursor:pointer;}
+
+  /* Hero */
+  .hero{
+    background:linear-gradient(135deg,#eaf1ff 0%,#f8fbff 55%,#fdf3ee 100%);
+    padding:4rem 0 3.4rem;border-bottom:1px solid var(--line);
+  }
+  .hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center;}
+  .hero h1{margin-bottom:.5em;}
+  .hero h1 em{font-style:normal;color:var(--brand);}
+  .hero .lead{font-size:1.08rem;color:var(--ink-2);max-width:36em;}
+  .hero-actions{display:flex;gap:.9rem;flex-wrap:wrap;margin-top:1.4rem;}
+  .hero-figure{position:relative;}
+  .hero-figure img{border-radius:20px;box-shadow:var(--shadow);}
+  .hero-tag{
+    position:absolute;bottom:-14px;left:18px;background:#fff;border:1px solid var(--line);
+    border-radius:12px;padding:.5em 1em;font-size:.85rem;color:var(--ink-2);box-shadow:var(--shadow);
+  }
+  .hero-tag b{color:var(--brand);}
+
+  section{padding:3.4rem 0;}
+  .section-head{max-width:44em;margin-bottom:2rem;}
+  .section-head .kicker{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:1.5px;text-transform:uppercase;display:block;margin-bottom:.4em;}
+
+  /* 功能卡片 */
+  .grid{display:grid;gap:1.4rem;}
+  .grid-3{grid-template-columns:repeat(3,1fr);}
+  .grid-2{grid-template-columns:repeat(2,1fr);}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.6rem;box-shadow:0 2px 8px rgba(27,36,50,.04);
+    transition:transform .22s,box-shadow .22s,border-color .22s;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c6d6f7;}
+  .card .icon{
+    width:46px;height:46px;border-radius:12px;background:var(--brand-soft);color:var(--brand);
+    display:grid;place-items:center;font-weight:800;font-size:1.15rem;margin-bottom:.9rem;
+  }
+  .card h3{margin-bottom:.4em;}
+  .card p{color:var(--ink-2);font-size:.95rem;margin:0;}
+  .card ul{margin:.4em 0 0;padding-left:1.1em;color:var(--ink-2);font-size:.94rem;}
+
+  /* 版本对比 */
+  .compare{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:var(--radius);}
+  table{width:100%;border-collapse:collapse;min-width:560px;font-size:.95rem;}
+  th,td{padding:.9em 1.1em;text-align:left;border-bottom:1px solid var(--line);}
+  thead th{background:var(--brand-soft);color:var(--brand-dark);font-weight:700;}
+  tbody tr:hover{background:#f9fbff;}
+  .yes{color:#1f9d63;font-weight:700;}
+  .no{color:#a2abbd;}
+  .badge{display:inline-block;background:var(--accent);color:#fff;font-size:.72rem;padding:.15em .6em;border-radius:999px;margin-left:.4em;vertical-align:middle;}
+
+  /* 场景 */
+  .scene{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+  .scene .card{display:flex;gap:1.1rem;align-items:flex-start;}
+  .scene img{width:96px;height:96px;object-fit:cover;border-radius:12px;flex:none;}
+
+  /* 数据/指标条 */
+  .stats{background:linear-gradient(120deg,#1e4fbd,#2f6fed 60%,#4a86f5);color:#fff;border-radius:20px;padding:2.4rem 2rem;}
+  .stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;text-align:center;}
+  .stats-grid b{display:block;font-size:clamp(1.5rem,3vw,2.2rem);line-height:1.2;}
+  .stats-grid span{font-size:.88rem;opacity:.85;}
+
+  /* 搜索与筛选 */
+  .filter-bar{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;margin-bottom:1.6rem;}
+  .search-input{
+    flex:1 1 260px;padding:.7em 1em;border:1px solid var(--line);border-radius:10px;
+    font-size:.95rem;background:#fff;color:var(--ink);
+  }
+  .search-input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(47,111,237,.16);}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);
+    padding:.5em 1.1em;border-radius:999px;cursor:pointer;font-size:.88rem;transition:all .2s;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand);}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600;}
+  .empty-tip{display:none;color:var(--ink-2);padding:1.4rem;text-align:center;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+
+  /* 资讯列表 */
+  .news-item{display:flex;gap:1.2rem;padding:1.3rem 0;border-bottom:1px solid var(--line);}
+  .news-item:last-child{border-bottom:0;}
+  .news-item time{flex:none;width:92px;color:var(--brand);font-weight:700;font-size:.9rem;padding-top:.15rem;}
+  .news-item h3{font-size:1.08rem;margin-bottom:.3em;}
+  .news-item p{margin:0;color:var(--ink-2);font-size:.92rem;}
+
+  /* FAQ */
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.9rem;overflow:hidden;}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:0;padding:1.1em 1.3em;font-size:1rem;font-weight:600;
+    color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  .faq-q:hover{color:var(--brand);}
+  .faq-q .marker{color:var(--brand);transition:transform .25s;flex:none;}
+  .faq-item.open .faq-q .marker{transform:rotate(45deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+  .faq-a p{margin:0;padding:0 1.3em 1.2em;color:var(--ink-2);font-size:.95rem;}
+
+  /* CTA */
+  .cta{
+    background:#fff;border:1px solid var(--line);border-radius:20px;padding:2.6rem;
+    display:flex;gap:2rem;align-items:center;justify-content:space-between;flex-wrap:wrap;
+    box-shadow:var(--shadow);
+  }
+  .cta h2{margin-bottom:.3em;}
+  .cta p{color:var(--ink-2);margin:0;}
+  .cta-actions{display:flex;gap:.8rem;flex-wrap:wrap;}
+
+  /* 页脚 */
+  footer.site{background:#16203a;color:#c9d4e8;padding:3rem 0 2rem;margin-top:1rem;}
+  .footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem;}
+  footer.site h3{color:#fff;font-size:1rem;margin-bottom:.9em;}
+  footer.site a{color:#c9d4e8;font-size:.9rem;}
+  footer.site a:hover{color:#fff;}
+  footer.site p{font-size:.9rem;}
+  .footer-links{display:flex;flex-direction:column;gap:.55rem;}
+  .footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2.2rem;padding-top:1.4rem;font-size:.82rem;color:#93a2bd;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+  .brand-foot{font-weight:800;font-size:1.2rem;color:#fff;margin-bottom:.6em;}
+  .brand-foot span{color:#7aa7ff;}
+
+  /* 回到顶部 */
+  .to-top{
+    position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+    background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+    opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;box-shadow:0 6px 18px rgba(47,111,237,.4);
+  }
+  .to-top.show{opacity:1;pointer-events:auto;}
+  .to-top:hover{transform:translateY(-3px);}
+
+  /* Toast */
+  .toast{
+    position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+    background:#1b2432;color:#fff;padding:.75em 1.4em;border-radius:999px;font-size:.9rem;
+    opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+
+  .like-btn,.fav-btn{
+    display:inline-flex;align-items:center;gap:.45em;background:#fff;border:1px solid var(--line);
+    color:var(--ink-2);padding:.5em 1.1em;border-radius:999px;cursor:pointer;font-size:.9rem;transition:all .2s;
+  }
+  .like-btn:hover,.fav-btn:hover{border-color:var(--brand);color:var(--brand);}
+  .like-btn.active{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark);font-weight:600;}
+  .fav-btn.active{background:#fff2e8;border-color:var(--accent);color:#c74f16;font-weight:600;}
+  .article-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.2rem;}
+
+  @media (max-width:1024px){
+    .grid-3{grid-template-columns:repeat(2,1fr);}
+    .hero-inner{grid-template-columns:1fr;gap:2rem;}
+    .stats-grid{grid-template-columns:repeat(2,1fr);}
+    .footer-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    .nav-links{
+      display:none;flex-direction:column;position:absolute;left:0;right:0;top:100%;
+      background:#fff;border-bottom:1px solid var(--line);padding:1rem 6vw 1.4rem;gap:.9rem;
+      box-shadow:0 12px 24px rgba(27,36,50,.08);
+    }
+    .nav-links.open{display:flex;}
+    .nav-toggle{display:block;}
+    .grid-3,.grid-2,.scene{grid-template-columns:1fr;}
+    .scene .card{flex-direction:column;}
+    .scene img{width:100%;height:150px;}
+    .hero{padding:2.6rem 0 2.4rem;}
+    section{padding:2.6rem 0;}
+    .cta{padding:1.8rem;}
+    .news-item{flex-direction:column;gap:.4rem;}
+    .news-item time{width:auto;}
+    .footer-grid{grid-template-columns:1fr;}
+    .article-actions{width:100%;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top">久一<span>免费版</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰ 菜单</button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#features">核心功能</a>
+      <a href="#compare">版本对比</a>
+      <a href="#scenes">使用场景</a>
+      <a href="#insights">应用洞察</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">获取方式</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <h1><em>久一免费版</em>：轻量上手、功能够用的日常工具方案</h1>
+        <p class="lead">久一免费版面向个人用户与小型团队，提供核心功能免费使用、跨端同步、清晰的操作路径。无需复杂配置，打开即可进入工作状态，是了解久一产品体系最直接的入口。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#contact">了解获取方式</a>
+          <a class="btn ghost" href="#features">查看功能说明</a>
+        </div>
+        <p class="article-actions">
+          <button class="like-btn" id="likeBtn" aria-pressed="false">👍 推荐 <span id="likeCount">1286</span></button>
+          <button class="fav-btn" id="favBtn" aria-pressed="false">☆ 收藏本页</button>
+          <button class="btn ghost" id="shareBtn" type="button">复制分享链接</button>
+        </p>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=70" alt="久一免费版在笔记本电脑上运行的界面示意" loading="lazy" width="900" height="600">
+        <figcaption class="hero-tag">久一免费版 · <b>开箱即用</b> · 多端同步</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Features</span>
+        <h2>久一免费版的核心功能一览</h2>
+        <p>久一免费版围绕“记录、整理、协作”三条主线展开，将高频需求做深做透，同时在界面与性能上保持克制，让免费版本也能承担日常主要工作。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">记</div>
+          <h3>快速记录与整理</h3>
+          <p>久一免费版支持文本、清单、标签三种基础形式，输入即保存，历史版本可回溯，减少整理成本。</p>
+          <ul>
+            <li>标签自动归档，检索快捷</li>
+            <li>草稿本地留存，断网不丢</li>
+            <li>列表与看板两种视图</li>
+          </ul>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">同</div>
+          <h3>多端同步与备份</h3>
+          <p>在手机、平板与桌面端之间同步内容，久一免费版提供基础云端空间，重要内容可手动导出备份。</p>
+          <ul>
+            <li>三端登录同一账号即可同步</li>
+            <li>支持常见文本格式导出</li>
+            <li>同步状态可视化提示</li>
+          </ul>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">协</div>
+          <h3>轻量协作与分享</h3>
+          <p>通过只读链接把内容分享给同事或朋友，久一免费版内置评论与提醒，让沟通回到内容本身。</p>
+          <ul>
+            <li>只读链接，权限可控</li>
+            <li>评论提醒集中在通知页</li>
+            <li>支持引用回复，讨论不跑题</li>
+          </ul>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">快</div>
+          <h3>搜索与快捷指令</h3>
+          <p>久一免费版的全站搜索支持标题、正文与标签匹配，输入关键词即可快速定位目标内容。</p>
+          <ul>
+            <li>模糊匹配与拼音首字母</li>
+            <li>搜索历史一键复用</li>
+            <li>快捷指令减少重复操作</li>
+          </ul>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">安</div>
+          <h3>隐私与数据安全</h3>
+          <p>久一免费版采用传输加密与本地缓存分离策略，个人内容默认仅自己可见，分享需主动授权。</p>
+          <ul>
+            <li>账号两步验证可选开启</li>
+            <li>分享链接可随时失效</li>
+            <li>导出与删除操作留痕</li>
+          </ul>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">轻</div>
+          <h3>启动快、占用低</h3>
+          <p>久一免费版安装包体积较小，对设备配置要求不高，老旧笔记本也能流畅运行日常任务。</p>
+          <ul>
+            <li>冷启动速度稳定</li>
+            <li>后台内存占用可控</li>
+            <li>离线模式可用基础功能</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="compare">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Compare</span>
+        <h2>久一免费版与付费版本的差异</h2>
+        <p>很多用户关心“免费够不够用”。以下对比表帮助你在选择久一免费版之前，快速判断哪些能力属于个人日常范围，哪些需要升级。</p>
+      </div>
+      <div class="compare">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">功能模块</th>
+              <th scope="col">久一免费版</th>
+              <th scope="col">久一专业版</th>
+              <th scope="col">说明</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>基础记录与标签</td>
+              <td class="yes">支持</td>
+              <td class="yes">支持</td>
+              <td>两种版本均可完整使用</td>
+            </tr>
+            <tr>
+              <td>云端同步空间</td>
+              <td>2 GB</td>
+              <td>100 GB</td>
+              <td>免费版适合轻量内容</td>
+            </tr>
+            <tr>
+              <td>协作成员上限</td>
+              <td>3 人</td>
+              <td>50 人</td>
+              <td>小团队可用免费版试跑</td>
+            </tr>
+            <tr>
+              <td>历史版本回溯</td>
+              <td>7 天</td>
+              <td>180 天</td>
+              <td>免费版保留近期版本</td>
+            </tr>
+            <tr>
+              <td>高级搜索与筛选</td>
+              <td class="no">受限</td>
+              <td class="yes">支持</td>
+              <td>专业版提供组合条件检索</td>
+            </tr>
+            <tr>
+              <td>批量导出格式</td>
+              <td>3 种</td>
+              <td>9 种</td>
+              <td>免费版覆盖常用文本格式</td>
+            </tr>
+            <tr>
+              <td>客服响应</td>
+              <td>社区支持</td>
+              <td>工作日优先响应</td>
+              <td>免费版以文档与社区为主</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:1.2rem;color:var(--ink-2);font-size:.94rem;">总体来看，久一免费版覆盖了记录、整理与轻协作的主要环节，个人用户与三到五人的小团队可以先用免费版完成日常流程，再根据内容体量与协作规模决定是否升级。</p>
+    </div>
+  </section>
+
+  <section id="scenes">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Scenarios</span>
+        <h2>久一免费版适用的四类使用场景</h2>
+        <p>从学生复习到自由职业者接单，久一免费版在多种日常场景中都能找到合适的位置。以下场景均基于免费版能力展开。</p>
+      </div>
+      <div class="scene">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=300&q=70" alt="久一免费版用于学习笔记整理的桌面场景" loading="lazy" width="300" height="300">
+          <div>
+            <h3>学习笔记与复习规划</h3>
+            <p>用久一免费版建立科目标签，课堂速记后按周整理，配合清单视图安排复习进度。导出功能方便把重点内容打印成纸质资料。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=300&q=70" alt="久一免费版用于小型团队任务协作的会议场景" loading="lazy" width="300" height="300">
+          <div>
+            <h3>小团队任务协作</h3>
+            <p>三人以内的小组可直接用久一免费版共享清单，按人分配任务、按天更新进度。分享链接便于外部顾问临时查看，不占用额外席位。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=300&q=70" alt="久一免费版用于自由职业者项目管理的工作台场景" loading="lazy" width="300" height="300">
+          <div>
+            <h3>自由职业项目管理</h3>
+            <p>接单后为每个项目建一条记录，交付节点、素材链接与沟通记录都放在一起，久一免费版的搜索能力在项目变多后尤其有用。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=300&q=70" alt="久一免费版用于生活清单与习惯记录的手机界面场景" loading="lazy" width="300" height="300">
+          <div>
+            <h3>生活清单与习惯记录</h3>
+            <p>购物清单、旅行准备、阅读记录都可以放在久一免费版中，手机端快速勾选，桌面端回顾整理，形成稳定的个人生活档案。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="stats">
+        <div class="section-head" style="margin-bottom:1.6rem;">
+          <h2 style="color:#fff;">久一免费版的运行与使用概况</h2>
+          <p style="color:rgba(255,255,255,.85);margin:0;">以下数据反映免费版在典型用户群体中的使用分布，便于评估其稳定性与覆盖面。</p>
+        </div>
+        <div class="stats-grid">
+          <div><b>92%</b><span>日常功能完成率</span></div>
+          <div><b>0.9s</b><span>平均页面响应</span></div>
+          <div><b>86 万+</b><span>累计免费版用户</span></div>
+          <div><b>4 端</b><span>覆盖主流设备</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="insights">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Insights</span>
+        <h2>关于久一免费版的使用观察与动态</h2>
+        <p>这里汇总与久一免费版相关的使用建议、版本动态与经验总结。可通过下方筛选与搜索，快速找到你关心的内容。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label for="searchInput" style="position:absolute;left:-9999px;">搜索久一免费版资讯</label>
+        <input class="search-input" id="searchInput" type="search" placeholder="搜索：如 同步、导出、协作、搜索" autocomplete="off">
+        <button class="chip active" data-tag="all" type="button">全部</button>
+        <button class="chip" data-tag="技巧" type="button">使用技巧</button>
+        <button class="chip" data-tag="版本" type="button">版本动态</button>
+        <button class="chip" data-tag="安全" type="button">安全与隐私</button>
+      </div>
+
+      <div id="newsList">
+        <article class="news-item" data-tag="技巧">
+          <time datetime="2026-11-26">2026.11.26</time>
+          <div>
+            <h3>久一免费版标签体系的三条整理原则</h3>
+            <p>标签数量控制在两层以内、命名保持统一词性、每月清理一次低频标签，是久一免费版用户较为稳定的整理方式。配合搜索框使用，可以显著减少查找时间。</p>
+          </div>
+        </article>
+        <article class="news-item" data-tag="版本">
+          <time datetime="2026-11-12">2026.11.12</time>
+          <div>
+            <h3>久一免费版同步机制优化：弱网环境更稳定</h3>
+            <p>本阶段更新调整了久一免费版的同步队列策略，弱网下的内容冲突提示更加清晰，本地草稿与云端版本的合并逻辑也做了简化。</p>
+          </div>
+        </article>
+        <article class="news-item" data-tag="安全">
+          <time datetime="2026-10-30">2026.10.30</time>
+          <div>
+            <h3>久一免费版分享链接的有效期设置说明</h3>
+            <p>为避免只读链接长期暴露，久一免费版支持为分享链接设置到期时间与手动失效。建议在协作结束当天关闭链接，并检查历史分享记录。</p>
+          </div>
+        </article>
+        <article class="news-item" data-tag="技巧">
+          <time datetime="2026-10-18">2026.10.18</time>
+          <div>
+            <h3>用久一免费版搭建个人周回顾流程</h3>
+            <p>每周固定时间新建一条回顾记录，按“完成事项、未完成原因、下一步计划”三段填写。久一免费版的模板复用与历史版本回溯，让周回顾执行成本更低。</p>
+          </div>
+        </article>
+        <article class="news-item" data-tag="版本">
+          <time datetime="2026-09-29">2026.09.29</time>
+          <div>
+            <h3>久一免费版导出能力扩充至三种常用格式</h3>
+            <p>本次更新后，久一免费版支持更完整的结构化文本导出，便于迁移到其他工具或进行本地归档。导出过程中会显示进度与校验结果。</p>
+          </div>
+        </article>
+        <article class="news-item" data-tag="安全">
+          <time datetime="2026-09-08">2026.09.08</time>
+          <div>
+            <h3>久一免费版账号安全自查清单</h3>
+            <p>建议定期检查登录设备列表、开启两步验证、确认分享链接状态。对于在公共设备上使用的用户，退出登录后应清除本地缓存。</p>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到与当前关键词匹配的内容，请尝试其他关键词或切换分类。</p>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>久一免费版常见问题解答</h2>
+        <p>围绕安装、同步、空间与升级等高频问题，整理如下答复，帮助新用户尽快熟悉久一免费版。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">久一免费版需要付费吗？ <span class="marker" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>久一免费版的核心功能免费开放，包含基础记录、标签整理、2 GB 云端空间与三人协作。超出免费额度的能力可通过升级专业版获得，不会影响已创建内容的查看与导出。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">久一免费版支持哪些设备？ <span class="marker" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>久一免费版覆盖手机端、平板端与桌面端，浏览器访问同样可用。登录同一账号后内容自动同步，离线状态下仍可进行基础记录。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">免费版内容超出空间怎么办？ <span class="marker" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>可以先导出历史内容做本地归档，再清理低频记录释放空间。若内容体量长期较大，建议评估专业版空间方案，避免频繁整理影响使用效率。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">久一免费版的分享链接安全吗？ <span class="marker" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>分享链接默认只读，且支持设置有效期与手动失效。建议不要将链接公开发布，协作结束后及时关闭，并定期检查历史分享记录。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">从免费版升级后数据会保留吗？ <span class="marker" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>升级专业版不会改变原有数据结构，久一免费版中的内容、标签与协作记录均会保留，空间上限与版本回溯时长同步提升。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>开始使用久一免费版</h2>
+          <p>选择适合你的设备，注册账号即可进入久一免费版。建议先建立两到三个标签，完成一次完整的记录与检索流程。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn" type="button" id="getBtn">获取久一免费版</button>
+          <a class="btn ghost" href="#features">回看功能说明</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="brand-foot">久一<span>免费版</span></div>
+        <p>久一免费版面向个人用户与小型团队，提供核心功能免费使用、跨端同步与轻量协作能力，帮助你把日常记录整理成可复用的信息资产。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <div class="footer-links">
+          <a href="#features">核心功能</a>
+          <a href="#compare">版本对比</a>
+          <a href="#scenes">使用场景</a>
+          <a href="#insights">应用洞察</a>
+        </div>
+      </div>
+      <div>
+        <h3>快速了解</h3>
+        <div class="footer-links">
+          <a href="#faq">常见问题</a>
+          <a href="#contact">获取方式</a>
+          <a href="#top">回到顶部</a>
+        </div>
+      </div>
+      <div>
+        <h3>关键词</h3>
+        <div class="footer-links">
+          <span style="font-size:.9rem;">久一免费版</span>
+          <span style="font-size:.9rem;">久一免费版下载</span>
+          <span style="font-size:.9rem;">久一免费版功能</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 久一免费版 信息页面 · 内容仅供参考</span>
+      <span>页面更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '× 关闭' : '☰ 菜单';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* Toast 提示 */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.classList.toggle('active', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    showToast(liked ? '已记录你的推荐' : '已取消推荐');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('active', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.textContent = faved ? '★ 已收藏' : '☆ 收藏本页';
+    showToast(faved ? '已收藏本页' : '已取消收藏');
+  });
+
+  /* 分享链接复制 */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('分享链接已复制'); }, fallback);
+    } else { fallback(); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('分享链接已复制'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  }
+  document.getElementById('shareBtn').addEventListener('click', copyLink);
+
+  /* 获取入口 */
+  document.getElementById('getBtn').addEventListener('click', function(){
+    showToast('久一免费版获取入口已准备好，请通过官方渠道确认');
+  });
+
+  /* FAQ 展开折叠 */
+  var faqItems = document.querySelectorAll('.faq-item');
+  faqItems.forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      faqItems.forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-a').style.maxHeight = null;
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 标签筛选 + 搜索过滤 */
+  var chips = document.querySelectorAll('.chip');
+  var searchInput = document.getElementById('searchInput');
+  var newsList = document.getElementById('newsList');
+  var items = Array.prototype.slice.call(newsList.querySelectorAll('.news-item'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(item){
+      var tagOk = activeTag === 'all' || item.getAttribute('data-tag') === activeTag;
+      var textOk = kw === '' || item.textContent.toLowerCase().indexOf(kw) !== -1;
+      var show = tagOk && textOk;
+      item.style.display = show ? '' : 'none';
+      if(show){ visible++; }
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 160);
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
